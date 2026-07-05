@@ -1,0 +1,2 @@
+# Kado
+Maaf dan selamat
